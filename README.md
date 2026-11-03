@@ -23,7 +23,7 @@ OpenMuscle enables wearable biosensing devices using custom sensors, open firmwa
 | Project | Description | Repository |
 |--------|-------------|------------|
 | **FlexGrid** | 60-sensor wearable: flexible sensor PCB plus rigid controller PCB | [OpenMuscle-FlexGrid](https://github.com/Open-Muscle/OpenMuscle-FlexGrid) |
-| **FlexGrid Firmware** | MicroPython firmware for the FlexGrid controller (ESP32-S3) | [FlexGridV3-Firmware](https://github.com/Open-Muscle/FlexGridV3-Firmware) |
+| **FlexGrid Firmware** | MicroPython firmware for the FlexGrid V4 band (ESP32-S3); V3 boards use [FlexGridV3-Firmware](https://github.com/Open-Muscle/FlexGridV3-Firmware) | [FlexGridV4-Firmware](https://github.com/Open-Muscle/FlexGridV4-Firmware) |
 | **LASK5** | Handheld labeler wand for capturing ground-truth gesture labels | [OpenMuscle-LASK5](https://github.com/Open-Muscle/OpenMuscle-LASK5) |
 | **Software** | PC application: data capture, ML training and inference, web UI | [OpenMuscle-Software](https://github.com/Open-Muscle/OpenMuscle-Software) |
 | **AR / XR** | WebXR client and the future native headset app | [OpenMuscle-AR](https://github.com/Open-Muscle/OpenMuscle-AR) |
